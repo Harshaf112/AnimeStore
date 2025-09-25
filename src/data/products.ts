@@ -1,9 +1,75 @@
 import { Product } from '../types';
+import tanjiroImg from '../assets/tanjiro.jpg';
+import gojosoratuImg from '../assets/gojosotaru.jpg'
+import muzanImg from '../assets/muzan.jpg'
+import rengokuImg from '../assets/rengoku.jpg'
+import sukunaImg from '../assets/sukuna.jpg'
+import nezukoImg from '../assets/nezuko.jpg'
 
 export const products: Product[] = [
   // Character Sketches
   {
     id: '1',
+    name: 'Demon Slayer-Tanjiro sketch',
+    price: 32.99,
+    image: tanjiroImg,
+    category: 'sketch',
+    type: 'character-sketch',
+    description: 'Tanjiro while fighting with the Red mark',
+    inStock: true,
+  },
+  {
+    id: '2',
+    name: 'Gojo-Saotu sketch',
+    price: 28.99,
+    image: gojosoratuImg,
+    category: 'sketch',
+    type: 'character-sketch',
+    description: 'Gojo-satoru with purple void expansion sketch',
+    inStock: true,
+  },
+  {
+    id: '3',
+    name: 'Muzan Kibutsuji',
+    price: 49.99,
+    image: muzanImg,
+    category: 'sketch',
+    type: 'character-sketch',
+    description: 'Greatest Villain of all time Muzan Kibutsuji',
+    inStock: true,
+  },
+  {
+    id: '4',
+    name: 'Kyojuro Rengoku',
+    price: 39.99,
+    image: rengokuImg,
+    category: 'sketch',
+    type: 'character-sketch',
+    description: 'Flame Hashira Rengoku from Demon Slayer',
+    inStock: true,
+  },
+  {
+    id: '5',
+    name: 'Sukuna-Jujustu kaisen sketch',
+    price: 42.99,
+    image: sukunaImg,
+    category: 'sketch',
+    type: 'character-sketch',
+    description: 'Let Sukuna have his 10 Fingers back',
+    inStock: true,
+  },
+  {
+    id: '6',
+    name: 'My Hero Academia Training Pants',
+    price: 30.99,
+    image: nezukoImg,
+    category: 'sketch',
+    type: 'character-sketch',
+    description: 'Nezuko-chan the sister of Tanjiro-san',
+    inStock: true,
+  },
+  {
+    id: '7',
     name: 'Naruto Portrait Sketch',
     price: 29.99,
     image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM1YBK-_mAR7T0GUP7rXRS4zGEQ5qHBq5ilQ&s',
@@ -13,7 +79,7 @@ export const products: Product[] = [
     inStock: true,
   },
   {
-    id: '2',
+    id: '8',
     name: 'Attack on Titan Action Sketch',
     price: 34.99,
     image: 'https://i.redd.it/eren-jaeger-attack-on-titan-graphite-pencil-drawing-v0-bt5xkb8lvij91.jpg?width=3024&format=pjpg&auto=webp&s=fb2ede24378eb9fdcace9b5dbdd2ab96aaf17095',
@@ -23,7 +89,7 @@ export const products: Product[] = [
     inStock: true,
   },
   {
-    id: '3',
+    id: '9',
     name: 'Dragon Ball Z Battle Scene',
     price: 39.99,
     image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_lTaoYZ0-AGkeSPxzVK9gibNJ16_Cqqtz-A&s',
@@ -33,7 +99,7 @@ export const products: Product[] = [
     inStock: true,
   },
   {
-    id: '4',
+    id: '10',
     name: 'One Piece Luffy Sketch',
     price: 27.99,
     image: 'https://sketchok.com/images/articles/06-anime/002-one-piece/26/16m.jpg',
@@ -45,7 +111,7 @@ export const products: Product[] = [
 
   // Clothing
   {
-    id: '5',
+    id: '11',
     name: 'Akatsuki Clouds T-Shirt',
     price: 24.99,
     image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8AIHSHnd2uGbD4EYIDwQ9z7MdcKvdbHhoHg&s',
@@ -55,7 +121,7 @@ export const products: Product[] = [
     inStock: true,
   },
   {
-    id: '6',
+    id: '12',
     name: 'Survey Corps Hoodie',
     price: 49.99,
     image: 'https://i.etsystatic.com/61142948/r/il/b9bc2a/7142293829/il_fullxfull.7142293829_9pcf.jpg',
@@ -65,7 +131,7 @@ export const products: Product[] = [
     inStock: true,
   },
   {
-    id: '7',
+    id: '13',
     name: 'Dragon Ball Training Pants',
     price: 34.99,
     image: 'https://theclinchfightshop.com/cdn/shop/products/dragonballzLADIESgokuorangespatspants3_1024x1024.jpg?v=1651263257',
@@ -75,7 +141,7 @@ export const products: Product[] = [
     inStock: true,
   },
   {
-    id: '8',
+    id: '14',
     name: 'One Piece Straw Hat T-Shirt',
     price: 22.99,
     image: 'https://m.media-amazon.com/images/I/816pKD8QeuL._UY1100_.jpg',
@@ -85,7 +151,7 @@ export const products: Product[] = [
     inStock: true,
   },
   {
-    id: '9',
+    id: '15',
     name: 'Demon Slayer Haori Hoodie',
     price: 54.99,
     image: 'https://i.etsystatic.com/54089755/r/il/f470a6/7114824970/il_fullxfull.7114824970_l6hf.jpg',
@@ -95,7 +161,7 @@ export const products: Product[] = [
     inStock: true,
   },
   {
-    id: '10',
+    id: '16',
     name: 'My Hero Academia Training Pants',
     price: 32.99,
     image: 'https://animeape.com/wp-content/uploads/2024/04/set4-28.jpg',
